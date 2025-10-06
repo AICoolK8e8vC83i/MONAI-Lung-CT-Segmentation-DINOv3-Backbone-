@@ -1,0 +1,8 @@
+data_dir: ./Users/kc/MONAI-Lung-CT-Segmentation-DINOv3-Backbone-/data/Data
+batch_size: 4
+epochs: 25
+lr: 1e-4
+image_size: 256
+model: DINO_UNet
+loss: BCEWithLogitsLoss
+optimizer: AdamW
